@@ -184,7 +184,15 @@ Export → Convert → Inspect → HyperCluster (K8s) → Deploy VMs → Manage 
 
 ## Uninstall
 
-Remove `/Applications/Hypercluster.app`. The distribution folder includes `Uninstall-Hypercluster.command`, which can also remove cluster data; your trial record stays on the Mac so reinstalling does not start a new trial. Your licence key, if any, is kept in `~/.hypercluster/licence.key`.
+Quit Hypercluster and delete it from Applications. This does not touch any cluster you deployed.
+
+Deleting the app leaves your data on the Mac. To remove it, delete:
+
+- `~/Library/Application Support/Hypercluster/` (the cluster list, your saved `cluster.conf` files and history)
+- `~/Library/WebKit/dev.hypercluster.desktop/` and `~/Library/Caches/dev.hypercluster.desktop/`
+- `~/.hypercluster/license-acceptance.json`, and `~/.hypercluster/licence.key` if you entered a licence key
+
+The trial record (`~/.hypercluster/trial.json` and a Keychain item) is meant to stay, so reinstalling does not start a new trial.
 
 ## Version history
 
