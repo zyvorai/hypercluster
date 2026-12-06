@@ -1,0 +1,28 @@
+name: no-source
+# This repository publishes releases, docs and the website only. Application
+# source lives in a private repository. Fail if source files appear here.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  no-source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refuse application source
+        shell: bash
+        run: |
+          set -euo pipefail
+          bad=$(git ls-files | grep -E '(\.(swift|rs|go|py|ts|tsx|c|cc|cpp|h|m|mm|java|kt|pbxproj|entitlements)$|(^|/)(Cargo\.toml|Cargo\.lock|Package\.swift|Package\.resolved|go\.mod|Makefile|project\.yml)$|\.xcodeproj/|\.xcworkspace/)' || true)
+          # JavaScript is allowed only for the website (site/, docs/, demo/, try/) or root-level site scripts.
+          js=$(git ls-files | grep -E '\.(js|jsx|mjs|cjs)$' | grep -vE '^(site|docs|demo|try|public-site)/|^(site|theme|docs)\.js$|^scripts/.*\.mjs$' || true)
+          if [ -n "$bad$js" ]; then
+            echo "::error::Application source must not be published in this repository."
+            printf '%s\n' "$bad" "$js" | sed '/^$/d' | sed 's/^/  /'
+            exit 1
+          fi
+          echo "No application source found."
