@@ -21,7 +21,7 @@ You need an Apple Silicon Mac with macOS 11 or later, the tooling in [Requiremen
 2. Drag **Hypercluster** into **Applications**, open it and accept the Zyvor licence. The 30-day trial starts on this Mac.
 3. Click **New Cluster**, choose Quick Deploy or Cluster Studio, run preflight, deploy, then fetch the kubeconfig to `~/.kube/`.
 
-The same steps on the command line:
+The same steps as commands. The DMG installs the app only and does not put a `hypercluster` command on your `PATH`:
 
 ```bash
 hypercluster wizard           # write cluster.conf interactively
