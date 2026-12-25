@@ -203,6 +203,8 @@ The trial record (`~/.hypercluster/trial.json` and a Keychain item) is meant to 
 
 ## Licence and pricing
 
+**Free, with no order** ([Hypercluster Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
+
 HyperCluster is closed source under the [Zyvor Production Licence v2.0](LICENSE): a paid licence is needed to run it from Zyvor AI Labs Private Limited: USD 151 per node per year worldwide (excl. tax), or INR 14,999 per node per year in India (incl. 18% GST). The Desktop app for Mac is USD 101 / INR 9,999 per seat per year (clusters up to 5 nodes), and a team licence for up to 5 seats and 25 nodes is USD 504 / INR 49,999 per year, by invoice. The Desktop app starts a built-in 30-day trial on acceptance; for other trials, a 30-day trial is available on request from sales@zyvor.dev (a paid evaluation Order at no charge). Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking where a buy page exists; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: contact [sales@zyvor.dev](mailto:sales@zyvor.dev). Buy or get a quote: [zyvor.dev/buy](https://zyvor.dev/buy#hypercluster). Plans and prices are also on the [pricing page](https://zyvor.dev/hypercluster/pricing).
 
 ## Contact
