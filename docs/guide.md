@@ -99,7 +99,7 @@ Export → Convert → Inspect → HyperCluster (K8s) → Deploy VMs → Manage 
 
 | Product | Role after HyperCluster |
 |---------|------------------------|
-| [Zeus OS](https://zyvor.dev/zeus-os) | KubeVirt control plane on the cluster |
+| [Zyvor Zyrion](https://zyvor.dev/zyrion) | KubeVirt control plane on the cluster |
 | [Veyron](https://zyvor.dev/veyron) | KubeVirt VM command center |
 | [PacketWolf](https://zyvor.dev/packetwolf) | Kernel-native network intelligence |
 | [Forge](https://zyvor.dev/forge) | AI infrastructure on Kubernetes |
@@ -130,5 +130,6 @@ The trial record (`~/.hypercluster/trial.json` and a Keychain item) is meant to 
 
 | Version | Date | Changes |
 |---------|------|---------|
+| **0.2.1** | 2026-12 | Cluster edits are no longer lost when the app is relaunched; fixed a crash when opening Instruments; removed clusters no longer come back; trailing comments in cluster.conf are kept |
 | **0.2.0** | 2026-11 | First public notarized DMG (trial). Offline licence keys that never disable features, no default web-console password, web console binds to localhost by default, Kubespray v2.32.0, Kubernetes v1.36.4 default |
 | **0.1.0** | 2026-06 | Initial release: Desktop app, CLI, Kubespray v2.31.0, Kubernetes v1.35.4 default, four CNIs, k3s path, storage commands |
