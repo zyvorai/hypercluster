@@ -54,7 +54,6 @@ cluster.conf  ->  hypercluster  ->  Kubespray (Ansible)  ->  your nodes, over SS
                                     '- fetch-kubeconfig copies admin.conf from the first control-plane node
 ```
 
-
 ## Documentation
 
 | Topic | Pages |
@@ -64,8 +63,14 @@ cluster.conf  ->  hypercluster  ->  Kubespray (Ansible)  ->  your nodes, over SS
 | Operate | [Security](docs/guide.md#security) · [Uninstall](docs/guide.md#uninstall) |
 | Product | [zyvor.dev/hypercluster](https://zyvor.dev/hypercluster) · [sales@zyvor.dev](mailto:sales@zyvor.dev) |
 
-## Licence and pricing
+## Licence
 
-**Free, with no order** ([Hypercluster Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-HyperCluster is closed source under the [Zyvor Production Licence v2.0](LICENSE): a paid licence is needed to run it beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md) from Zyvor AI Labs Private Limited: USD 151 per node per year worldwide (excl. tax), or INR 14,999 per node per year in India (incl. 18% GST). The Desktop app for Mac is USD 101 / INR 9,999 per seat per year (clusters up to 5 nodes), and a team licence for up to 5 seats and 25 nodes is USD 504 / INR 49,999 per year, by invoice. The Desktop app starts a built-in 30-day trial on acceptance; for other trials, Under the [Free Use Addendum](FREE-USE-ADDENDUM.md), evaluation is free for 60 days on any number of nodes (no production use), and use on up to 3 nodes for your own internal operations, production included, is free; beyond that a paid Order is needed. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking where a buy page exists; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: contact [sales@zyvor.dev](mailto:sales@zyvor.dev). Buy or get a quote: [zyvor.dev/buy](https://zyvor.dev/buy#hypercluster). Plans and prices are also on the [pricing page](https://zyvor.dev/hypercluster/pricing).
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
+
+HyperCluster is closed source; this repository holds the customer documentation. The Desktop app starts a built-in 30-day trial when you accept the licence.
