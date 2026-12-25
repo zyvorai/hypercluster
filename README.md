@@ -2,6 +2,8 @@
 
 <img src="docs/assets/hero.svg" width="100%" alt="HyperCluster: Kubernetes on your own metal. Cluster lifecycle over SSH, with Kubespray underneath.">
 
+<p align="center"><b>From bare Linux nodes to a Kubernetes cluster you can scale and upgrade, driven by one file.</b></p>
+
 [![Release](https://img.shields.io/github/v/release/zyvorai/hypercluster?label=release&color=0071e3)](https://github.com/zyvorai/hypercluster/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
@@ -34,24 +36,59 @@ hypercluster fetch-kubeconfig # copy admin.conf from the first control-plane nod
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **One file** | Nodes, SSH access, Kubernetes version, container manager and CNI live in `cluster.conf`. |
-| **Every lifecycle step is a command** | Preflight, deploy, scale, upgrade, remove-node, kubeconfig, destroy, status and health. `-n` is a dry run. |
-| **Kubespray or k3s** | Kubespray is the default; `K8S_DISTRO="k3s"` gives a lightweight lab cluster. |
-| **Storage with guardrails** | Disks that hold data are reported ineligible, and `apply` refuses them unless you name each with `--confirm-destroy`. |
-| **KubeVirt and discovery** | Install KubeVirt and CDI; find hosts and VMs from libvirt, Proxmox, VMware, an SSH scan or CSV. |
-| **Optional AI help** | Off until you enable it; it calls the provider you configure. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**One file**<br>
+Nodes, SSH access, Kubernetes version, container manager and CNI live in `cluster.conf`.
+
+</td>
+<td width="50%" valign="top">
+
+**Every lifecycle step is a command**<br>
+Preflight, deploy, scale, upgrade, remove-node, kubeconfig, destroy, status and health. `-n` is a dry run.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Kubespray or k3s**<br>
+Kubespray is the default; `K8S_DISTRO="k3s"` gives a lightweight lab cluster.
+
+</td>
+<td width="50%" valign="top">
+
+**Storage with guardrails**<br>
+Disks that hold data are reported ineligible, and `apply` refuses them unless you name each with `--confirm-destroy`.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**KubeVirt and discovery**<br>
+Install KubeVirt and CDI; find hosts and VMs from libvirt, Proxmox, VMware, an SSH scan or CSV.
+
+</td>
+<td width="50%" valign="top">
+
+**Optional AI help**<br>
+Off until you enable it; it calls the provider you configure.
+
+</td>
+</tr>
+</table>
 
 ## How it works
 
-```
-cluster.conf  ->  hypercluster  ->  Kubespray (Ansible)  ->  your nodes, over SSH
-                                    |
-                                    |- clones the pinned Kubespray release (KUBESPRAY_VERSION)
-                                    |- generates the inventory and group_vars
-                                    |- cluster.yml | scale.yml | upgrade | reset
-                                    '- fetch-kubeconfig copies admin.conf from the first control-plane node
+```mermaid
+flowchart LR
+  C["cluster.conf"] --> H["hypercluster"]
+  H --> K["pinned Kubespray release<br/>inventory + group_vars"]
+  K -- SSH --> N["your nodes<br/>cluster.yml, scale.yml, upgrade, reset"]
+  N -- fetch-kubeconfig --> CFG["admin.conf"]
 ```
 
 ## Documentation
